@@ -66,6 +66,19 @@ public class Canvas
         shapes = new HashMap<Object, ShapeDescription>();
     }
 
+
+    /**
+     * Draw a String on the Canvas.
+     * @param  text   the String to be drawn
+     * @param  x      x co-ordinate for the text
+     * @param  y      y co-ordinate for the text
+     */
+    public void drawString(String text, int x, int y)
+    {
+        graphic.drawString(text, x, y);
+        canvas.repaint();
+    }
+
     /**
      * Set the canvas visibility and brings canvas to the front of screen
      * when made visible. This method can also be used to bring an already

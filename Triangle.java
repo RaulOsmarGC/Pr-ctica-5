@@ -169,6 +169,15 @@ public class Triangle
     }
 
     /**
+     * Mueve el triángulo a una posición específica en el lienzo.
+     */
+    public void moverEnCanva(int nuevaX, int nuevaY){
+        erase();
+        xPosition = nuevaX;
+        yPosition = nuevaY;
+        draw();
+    }
+    /**
      * Draw the triangle with current specifications on screen.
      */
     private void draw()

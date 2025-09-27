@@ -1,4 +1,3 @@
-import java.awt.*;
 import java.awt.geom.*;
 
 /**
@@ -87,6 +86,15 @@ public class Circle
         draw();
     }
 
+    /**
+     * Mueve el triángulo a una posición específica en el lienzo.
+     */
+    public void moverEnCanva(int nuevaX, int nuevaY){
+        erase();
+        xPosition = nuevaX;
+        yPosition = nuevaY;
+        draw();
+    }
     /**
      * Move the circle vertically by 'distance' pixels.
      */
